@@ -1,4 +1,4 @@
-|                 | [[http://dealii.org/][deal.ii]]   | [[http://libmesh.github.io/][libmesh]] | Comsol | Fenics                         | GetDP            | GetFEM++ | [[http://www.hiflow3.org/][HiFlow3]] | Elmer |
+|                 | [[http://dealii.org/][deal.ii]]   | [[http://libmesh.github.io/][libmesh]] | Comsol | [[http://fenicsproject.org/][Fenics]]                         | GetDP            | GetFEM++ | [[http://www.hiflow3.org/][HiFlow3]] | Elmer |
 |-----------------+-----------+---------+--------+--------------------------------+------------------+----------+---------+-------|
 | _mesh_          | only quad | mixed   | mixed  | mixed/ MPI with triangles only |                  |          |         |       |
 | _matrix-free_   | +         |         | +      |                                |                  |          |         |       |
