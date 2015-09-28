@@ -1,11 +1,10 @@
-|                 | deal.ii   | libmesh | Comsol | Fenics                         | GetDP            | GetFEM++ | Elmer |
-|-----------------+-----------+---------+--------+--------------------------------+------------------+----------+-------|
-| _mesh_          | only quad | mixed   | mixed  | mixed/ MPI with triangles only |                  |          |       |
-| _matrix-free_   | +         |         | +      |                                |                  |          |       |
-|-----------------+-----------+---------+--------+--------------------------------+------------------+----------+-------|
-| GUI             | -         | -       | +      | -                              | + (link to Gmsh) |          |       |
-| Wilkinson Prize | +         | -       | -      | +                              | -                |          |       |
-| Written in      | C++       | C++     |        |                                |                  |          |       |
-| interface:      |           |         |        |                                |                  |          |       |
-| Python          | -         |         | -      | +                              |                  |          |       |
-| matlab          |           |         |        |                                |                  |          |       |
+|                 | [[http://dealii.org/][deal.ii]]   | [[http://libmesh.github.io/][libmesh]] | Comsol | Fenics                         | GetDP            | GetFEM++ | [[http://www.hiflow3.org/][HiFlow3]] | Elmer |
+|-----------------+-----------+---------+--------+--------------------------------+------------------+----------+---------+-------|
+| _mesh_          | only quad | mixed   | mixed  | mixed/ MPI with triangles only |                  |          |         |       |
+| _matrix-free_   | +         |         | +      |                                |                  |          |         |       |
+| GUI             | -         | -       | +      | -                              | + (link to Gmsh) |          |         |       |
+| Wilkinson Prize | +         | -       | -      | +                              | -                |          |         |       |
+| Written in      | C++       | C++     |        |                                |                  |          |         |       |
+| interface:      |           |         |        |                                |                  |          |         |       |
+| Python          | -         |         | -      | +                              |                  |          |         |       |
+| matlab          |           |         |        |                                |                  |          |         |       |
