@@ -1,7 +1,7 @@
 Comparison is available on main page of the project at GitHub
 
-https://github.com/kostyfisik/FEA-compare
+[[https://github.com/kostyfisik/FEA-compare][https://github.com/kostyfisik/FEA-compare]]
 
 It is also available in HTML format
 
-http://htmlpreview.github.io/?https://github.com/kostyfisik/FEA-compare/blob/master/table.html
+[[http://htmlpreview.github.io/?https://github.com/kostyfisik/FEA-compare/blob/master/table.html][http://htmlpreview.github.io/?https://github.com/kostyfisik/FEA-compare/blob/master/table.html]]
