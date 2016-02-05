@@ -1,10 +1,7 @@
-|                 | [[http://dealii.org/][deal.ii]]   | [[http://libmesh.github.io/][libmesh]] | Comsol | [[http://fenicsproject.org/][Fenics]]                         | GetDP            | GetFEM++ | [[http://www.hiflow3.org/][HiFlow3]] | Elmer |
-|-----------------+-----------+---------+--------+--------------------------------+------------------+----------+---------+-------|
-| _mesh_          | only quad | mixed   | mixed  | mixed/ MPI with triangles only |                  |          |         |       |
-| _matrix-free_   | +         |         | +      |                                |                  |          |         |       |
-| GUI             | -         | -       | +      | -                              | + (link to Gmsh) |          |         |       |
-| Wilkinson Prize | +         | -       | -      | +                              | -                |          |         |       |
-| Written in      | C++       | C++     |        |                                |                  |          |         |       |
-| interface:      |           |         |        |                                |                  |          |         |       |
-| Python          | -         |         | -      | +                              |                  |          |         |       |
-| matlab          |           |         |        |                                |                  |          |         |       |
+Comparison is available on main page of the project at GitHub
+
+https://github.com/kostyfisik/FEA-compare
+
+It is also available in HTML format
+
+http://htmlpreview.github.io/?https://github.com/kostyfisik/FEA-compare/blob/master/table.html
